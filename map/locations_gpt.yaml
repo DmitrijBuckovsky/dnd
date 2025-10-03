@@ -1,0 +1,304 @@
+locations:
+  # --- MAIN CITIES ---
+  - name: Leskyr
+    type: city
+    region: Merchant's Pass
+    description: Central trade hub at the heart of Merchant's Pass.
+    distances:
+      - to: Eressari
+        direction: northeast (45°)
+        distance_days: 9
+        via: Merchant's Pass → Stravani → northern mountain road
+      - to: Velahdur
+        direction: south (180°)
+        distance_days: 6
+        via: Merchants Pass → Ironridge foothills
+      - to: Emerden
+        direction: west (270°)
+        distance_days: 7
+        via: Merchant's Pass → Mirevon → coastal road
+      - to: Verapos
+        direction: southeast (135°)
+        distance_days: 11
+        via: Merchant's Pass → Ironhaven → Fading Swamp crossing
+
+  - name: Eressari
+    type: city
+    region: Northern Mountains
+    description: Fortress city in the northern mountains, gateway to the Forest of Callanar.
+    distances:
+      - to: Leskyr
+        direction: southwest (225°)
+        distance_days: 9
+        via: Stravani → Merchant's Pass
+      - to: Stormwood
+        direction: east (90°)
+        distance_days: 4
+        via: forest road
+      - to: Eslym
+        direction: southeast (135°)
+        distance_days: 5
+        via: Forest of Callanar paths
+
+  - name: Velahdur
+    type: city
+    region: Ironridge Mountains
+    description: Stronghold in the Ironridge Mountains, guarding the southern passes.
+    distances:
+      - to: Leskyr
+        direction: north (0°)
+        distance_days: 6
+        via: Merchant's Pass
+      - to: Verapos
+        direction: southeast (135°)
+        distance_days: 7
+        via: Ironhaven → Fading Swamp road
+      - to: Stonehaven
+        direction: southwest (225°)
+        distance_days: 8
+        via: mountain passes → Dhuran road
+      - to: Therum
+        direction: south (180°)
+        distance_days: 10
+        via: southern ridge road
+
+  - name: Emerden
+    type: city
+    region: Ghivanni Delta
+    description: Major harbor city in the western delta, trading hub with the seas.
+    distances:
+      - to: Leskyr
+        direction: east (90°)
+        distance_days: 7
+        via: Mirevon → Merchant's Pass
+      - to: Pyre Port
+        direction: north (0°)
+        distance_days: 5
+        via: coastal road
+      - to: Esbury
+        direction: northwest (315°)
+        distance_days: 3
+        via: coastal villages
+      - to: Stonehaven
+        direction: south (180°)
+        distance_days: 7
+        via: Dhuran road
+
+  - name: Pyre Port
+    type: city
+    region: Starview Plains
+    description: Northern coastal port with access to the plains and orchards.
+    distances:
+      - to: Emerden
+        direction: south (180°)
+        distance_days: 5
+        via: coastal road
+      - to: Oakwood
+        direction: east (90°)
+        distance_days: 4
+        via: plains road
+
+  - name: Stonehaven
+    type: city
+    region: Southern Coast
+    description: Southern port and gateway into the Ironridge Mountains.
+    distances:
+      - to: Emerden
+        direction: north (0°)
+        distance_days: 7
+        via: Dhuran road
+      - to: Velahdur
+        direction: northeast (45°)
+        distance_days: 8
+        via: mountain passes
+      - to: Therum
+        direction: southeast (135°)
+        distance_days: 3
+        via: coastal road
+
+  - name: Therum
+    type: city
+    region: Southern Coast
+    description: Remote coastal settlement south of the Ironridge range.
+    distances:
+      - to: Stonehaven
+        direction: northwest (315°)
+        distance_days: 3
+        via: coastal road
+      - to: Velahdur
+        direction: north (0°)
+        distance_days: 10
+        via: southern ridge road
+
+  - name: Verapos
+    type: city
+    region: The Fading Swamp
+    description: City built on stilts and bridges deep within the Fading Swamp.
+    distances:
+      - to: Velahdur
+        direction: northwest (315°)
+        distance_days: 7
+        via: Ironhaven → swamp road
+      - to: Leskyr
+        direction: northwest (315°)
+        distance_days: 11
+        via: Ironhaven → Merchant's Pass
+      - to: Ironhaven
+        direction: northwest (315°)
+        distance_days: 4
+        via: swamp path
+
+  - name: Ironhaven
+    type: city
+    region: The Fading Swamp
+    description: Frontier city on the border of the swamp and the Ironridge foothills.
+    distances:
+      - to: Velahdur
+        direction: west (270°)
+        distance_days: 3
+        via: foothill road
+      - to: Verapos
+        direction: southeast (135°)
+        distance_days: 4
+        via: swamp path
+      - to: Leskyr
+        direction: northwest (315°)
+        distance_days: 8
+        via: Merchant's Pass
+
+  - name: Esbury
+    type: town
+    region: Western Coast
+    description: Small coastal town north of Emerden, known for fishing.
+    distances:
+      - to: Emerden
+        direction: southeast (135°)
+        distance_days: 3
+        via: coastal road
+      - to: Pyre Port
+        direction: northeast (45°)
+        distance_days: 6
+        via: coastal villages
+
+  # --- MINOR VILLAGES / FORTS ---
+  - name: Stravani
+    type: village
+    region: Merchant's Pass
+    description: Small waystop village along the northern branch of Merchant's Pass.
+    distances:
+      - to: Leskyr
+        direction: southwest (225°)
+        distance_days: 2
+        via: Merchant's Pass
+      - to: Eressari
+        direction: northeast (45°)
+        distance_days: 7
+        via: northern road
+
+  - name: Mirevon
+    type: village
+    region: Merchant's Pass
+    description: Farming settlement west of Leskyr, halfway to Emerden.
+    distances:
+      - to: Leskyr
+        direction: east (90°)
+        distance_days: 3
+        via: Merchant's Pass
+      - to: Emerden
+        direction: west (270°)
+        distance_days: 4
+        via: delta road
+
+  - name: Dhuran
+    type: fortress
+    region: Ironridge Mountains (southern foothills)
+    description: Military fortress guarding the road between Stonehaven and Velahdur.
+    distances:
+      - to: Stonehaven
+        direction: south (180°)
+        distance_days: 2
+        via: Dhuran road
+      - to: Velahdur
+        direction: northeast (45°)
+        distance_days: 6
+        via: mountain road
+
+  - name: Oakwood
+    type: village
+    region: Starview Plains
+    description: Woodland hamlet east of Pyre Port.
+    distances:
+      - to: Pyre Port
+        direction: west (270°)
+        distance_days: 4
+        via: plains road
+
+  - name: Stormwood
+    type: fortress
+    region: Forest of Callanar
+    description: Watch-fort on the eastern edge of Eressari, guarding forest trails.
+    distances:
+      - to: Eressari
+        direction: west (270°)
+        distance_days: 4
+        via: forest path
+
+  - name: Eslym
+    type: village
+    region: Forest of Callanar
+    description: Small woodland settlement southeast of Eressari.
+    distances:
+      - to: Eressari
+        direction: northwest (315°)
+        distance_days: 5
+        via: Callanar trail
+
+  # --- NATURAL REGIONS ---
+  - name: Ironridge Mountains
+    type: mountain_range
+    description: Massive mountain range dividing the continent north–south.
+    borders: [Leskyr, Velahdur, Stonehaven, Ironhaven, Dhuran]
+    size_days: 10
+    notes: Treacherous passes, snow in the north, volcanic ridges in the south.
+
+  - name: Forest of Callanar
+    type: forest
+    description: Dense, ancient woodland east of Eressari.
+    borders: [Eressari, Eslym, Stormwood]
+    size_days: 6
+    notes: Known for fey presence and hidden druidic circles.
+
+  - name: Starview Plains
+    type: plains
+    description: Fertile plains in the north, dotted with orchards and farms.
+    borders: [Pyre Port, Oakwood]
+    size_days: 5
+    notes: Clear night skies, visible constellations.
+
+  - name: The Fading Swamp
+    type: swamp
+    description: Vast marshland in the southeast, full of fog and decay.
+    borders: [Verapos, Ironhaven, Velahdur]
+    size_days: 7
+    notes: Dangerous to cross without guides, plagued by insects.
+
+  - name: Ghivanni Delta
+    type: river_delta
+    description: Western delta with winding rivers and fertile land.
+    borders: [Emerden, Esbury, Mirevon]
+    size_days: 4
+    notes: Main trade hub for food and fish, prone to flooding.
+
+  - name: Southern Coast
+    type: coast
+    description: Warm southern coastline with cliffs and hidden coves.
+    borders: [Stonehaven, Therum]
+    size_days: 3
+    notes: Pirate activity common.
+
+  - name: Merchant's Pass
+    type: valley_pass
+    description: Central trade corridor linking east and west.
+    borders: [Leskyr, Velahdur, Emerden, Stravani, Mirevon]
+    size_days: 5
+    notes: Safest road across the mountains, guarded by caravans.
