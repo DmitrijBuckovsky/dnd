@@ -1,0 +1,110 @@
+============
+=== KUBO ===
+============
+Name: Kubo
+Race: Lightfoot Halfling
+Class: Bard (College of Lore)
+Level: 5 (10225/14000 XP)
+Gender: Male
+Alignment: Chaotic Good
+Background: Entertainer and wanderer
+
+Rations: 5 d
+Water: 2 d
+Coins: 198 gp, 3 sp, 12 cp
+
+Hit Points: 39/39 (HD: 5d8 + CON)
+Slots: [1st: 4/4, 2nd: 3/3, 3rd: 2/2]
+
+=== ABILITIES ===
+Strength: 8(-1)
+Dexterity: 16 (+3)
+Constitution: 13 (+1)
+Intelligence: 12 (+1)
+Wisdom: 10 (0)
+Charisma: 16 (+3)
+Proficiency Bonus: +3(Simple weapons, DEX, CHA saves)
+AC: 13
+
+=== SAVING THROWS ===
+STR -1, (P)DEX +6, CON +1, INT +1, WIS +0, (P)CHA +5
+
+=== SKILLS (Proficiencies & Expertise) ===
+Expertise: Animal Handling, Stealth
+Acrobatics (DEX): +6
+Animal Handling (WIS): +6
+Stealth (DEX): +9
+Persuasion (CHA): +5
+Performance (CHA): +5
+Survival (WIS): +3
+
+=== FEATURES & TRAITS ===
+Lucky – při hodu 1 na d20 můžeš přehodit
+Brave – výhoda proti vystrašení (frightened)
+Halfling Nimbleness – můžeš projít prostorem většího tvora
+Jack of All Trades – +1/2 PB (+1) ke všem nepřipraveným skillům
+Song of Rest (d6) – spojenci při krátkém odpočinku dostanou extra léčení
+Bardic Inspiration (d8, CHA bonus = 2×/long rest) – přidá 1d8 k hodu spojence
+College of Lore – Cutting Words – reakce, sníží hod protivníka o 1d8
+
+=== ATTACKS ===
+Dagger
+ Attack: +6 (DEX + PB)
+ Damage: 1d4 + 3 piercing
+
+Light Crossbow (20 bolts)
+ Attack: +6 (DEX + PB)
+ Damage: 1d8 + 3 piercing
+
+=== SPELLCASTING ===
+Spellcasting Ability: Charisma
+Spell Save DC: 13 (8 + PB + CHA)
+Spell Attack Bonus: +5
+Cantrips Known: 3
+Spell Slots: [1st: 4/4, 2nd: 3/3, 3rd: 2/2]
+
+Cantrips:
+- Minor Illusion
+- Dancing Lights
+- Vicious Mockery
+
+Prepared Spells:
+- Animal Friendship (1st, 2nd, 3rd)
+- Disguise Self (1st)
+- Heroism (2nd, 3rd)
+- Hideous Laughter (1st)
+- Heat Metal (2nd, 3rd)
+- Invisibility (2nd, 3rd)
+- Locate Object (2nd)
+- Dispel Magic (3rd)
+- Speak with Plants (3rd)
+
+=== EQUIPMENT ===
+Dagger
+Light Crossbow (20 bolts)
+Leather Armor
+Lyre
+Entertainer’s Pack
+
+=== INVENTORY ===
+Backpack
+Bedroll
+Candles (5x)
+Costumes (2x)
+Disguise Kit
+Waterskin (2d)
+Deník Barona Kaelena
+Poznámky Lysandra
+5 modrých krystalů
+Pálenka
+
+=== COMBAT & ROLEPLAY TIPS ===
+- Používej Vicious Mockery k oslabování protivníků (disadvantage na příští útok).
+- Invisibility a Disguise Self ti dávají výhodu při infiltraci a úniku.
+- Heat Metal je brutální proti obrněným cílům – automatické poškození a ztráta zbraně.
+- Heroism posiluje tanky – každý tah dostanou dočasné HP.
+- Cutting Words (reakce): sniž hod útoku, poškození nebo schopnost cílů.
+
+- Bardic Inspiration (d8) – rozdávej spoluhráčům často; přidává k útoku, skillu, záchraně.
+- Jack of All Trades – jsi univerzální: házej na cokoli s aspoň +1 navíc.
+- Song of Rest – po krátkém odpočinku léčíš skupinu o extra d6.

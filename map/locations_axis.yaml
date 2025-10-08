@@ -1,0 +1,214 @@
+# === CITIES AND VILLAGES - COORDINATES TO FILL ===
+big_cities:
+  - name: Leskyir
+    region: Merchant's Pass
+    x: 1600
+    y: 1800
+  
+  - name: Æressari
+    region: Northern Mountains / Forest of Allanar
+    x: 2100
+    y: 900
+  
+  - name: Velahdur
+    region: Ironridge Mountains
+    x: 1400
+    y: 2700
+  
+  - name: Emberden
+    region: Ghivanni Delta
+    x: 400
+    y: 2100
+  
+  - name: Varapor
+    region: The Fading Swamp
+    x: 2400
+    y: 3400
+
+regions:
+  - name: Starview Plains
+    type: region
+    x0: 100
+    y0: 400
+    x1: 1500
+    y1: 1500
+  - name: Forest of Allanar
+    type: region
+    x0: 1600
+    y0: 300
+    x1: 2900
+    y1: 1500
+
+  - name: Iron Ridge Mountains
+    type: region
+    x0: 600
+    y0: 2600
+    x1: 1800
+    y1: 3700
+
+  - name: Ghivanni Delta
+    type: region
+    x0: 0
+    y0: 1300
+    x1: 1000
+    y1: 2300
+
+  - name: The Fading Swamp
+    type: region
+    x0: 2000
+    y0: 2700
+    x1: 2800
+    y1: 3700
+
+# === LESKYIR - MERCHANT'S PASS ===
+leskyir_settlements:
+  - name: Oasis of Serenity
+    type: small city
+    x: 1900
+    y: 1800
+  
+  - name: Village of Dust
+    type: village
+    x: 2200
+    y: 1900
+  
+  - name: Ironwood
+    type: small city
+    x: 1400
+    y: 2000
+
+# === ÆRESSARI - FOREST OF ALLANAR ===
+aressari_settlements:
+  - name: Stormwood
+    type: small city
+    x: 2700
+    y: 1000
+  
+  - name: Eslym
+    type: small city
+    x: 2800
+    y: 1200
+  
+  - name: Andizure
+    type: small city
+    x: 2400
+    y: 500
+  
+  - name: Cerallya
+    type: village
+    x: 1900
+    y: 700
+  
+  - name: Teafield
+    type: small city
+    x: 1900
+    y: 1000
+  
+  - name: Oakwood
+    type: small city
+    x: 1700
+    y: 1200
+  
+  - name: Strauvani
+    type: small city
+    x: 2200
+    y: 1500
+
+# === VELAHDUR - IRONRIDGE MOUNTAINS ===
+velahdur_settlements:
+  - name: Ironhaven
+    type: small city
+    x: 2000
+    y: 2900
+  
+  - name: Gondoba
+    type: small port city
+    x: 1600
+    y: 3100
+  
+  - name: Therum
+    type: small port city
+    x: 1000
+    y: 3700
+  
+  - name: Stonehaven
+    type: small port city
+    x: 800
+    y: 3500
+  
+  - name: Dhuran
+    type: village
+    x: 900
+    y: 3200
+  
+  - name: Venragh
+    type: small city
+    x: 1100
+    y: 3000
+  
+  - name: Giggeview
+    type: small city
+    x: 1100
+    y: 2700
+  
+  - name: Hillsburrow
+    type: small city
+    x: 1400
+    y: 2400
+
+# === EMBERDEN - GHIVANNI DELTA ===
+emberden_settlements:
+  - name: Emberridge
+    type: small city
+    x: 300
+    y: 2000
+  
+  - name: Esabury
+    type: small port city
+    x: 200
+    y: 1800
+  
+  - name: Pyre Port
+    type: small port city
+    x: 300
+    y: 1500
+  
+  - name: Mirevon
+    type: small city
+    x: 600
+    y: 1900
+  
+  - name: Glorre
+    type: village
+    x: 800
+    y: 2000
+
+  - name: Vlinas
+    type: small city
+    x: 600
+    y: 1700
+
+  - name: Silvagh
+    type: small port city
+    note: on island
+    x: 600
+    y: 2200
+  
+  - name: Swampwood
+    type: port village
+    note: on island
+    x: 700
+    y: 2400
+  
+  - name: Kharn
+    type: village
+    note: over river
+    x: 900
+    y: 2300
+
+# === VARAPOR - THE FADING SWAMP ===
+varapor_settlements:
+  - name: Istegan
+    type: small city
+    x: 2300
+    y: 3100

@@ -1,0 +1,243 @@
+# AL'MUNDI - WORLD DATA
+# D&D fantasy continent with Dwarves, Elves, Halflings, Humans, Dragonborn, Gnomes, Half-elves, Half-orcs, Tieflings
+
+# CRITICAL TRAVEL RULES FOR SMALL SETTLEMENTS:
+# When routing between small settlements, think about compass directions:
+# - If you're heading SOUTH and your destination is NORTH of a city on that route, you should reach it BEFORE the city, not after.
+# - Going past a city and then backtracking in the opposite direction is always wrong
+# - Character can always choose to go directly and not via a big city or take a route. He can go off-road if needed.
+# - NEVER backtrack if it creates opposite directions (going S then back N means you passed the point)
+# - Small settlements near big cities can be "on the way" even if not listed in route's "via"
+# - Check directions: If traveling Leskyir→Velahdur (S direction via Ironwood,Giggeview) and target 
+#    settlement is N of Velahdur, you likely pass near it BEFORE reaching Velahdur - don't go to Velahdur first!
+# - Example: Leskyir → Hillsburrow: Do not go Leskyir → Velahdur → Hillsburrow (S then N), instead go directly
+# - For settlements under same parent: direct travel (sum their distances from parent)
+# - Always consider geography and directions to avoid nonsensical backtracking
+
+description: The continent of Al'mundi is a typical D&D style fantasy world. Al'mundi is a vast landmass surrounded by water, home to various races such as Dwarves, Elves, Halflings, Humans, Dragonborn, Gnomes, Half-elves, Half-orcs, and Tieflings. The continent is divided into several regions, each with unique characteristics and settlements.
+
+map:
+  size: 3000x4000 px
+  coordinate_system: "[0,0] = top-left, x grows right, y grows down"
+  scale: 114.4 px/day
+  azimuths: "rounded to 10°"
+  distances: "rounded to 0.5 days"
+
+regions:
+  - name: Starview Plains
+    type: plains
+    map_location: north, northwest
+    bounds: [[100, 400], [1500, 1500]]
+    desc: Small to medium-sized villages inhabited by Humans, Gnomes, Halflings, Tieflings, Half-Elves, and Half-Orcs. These villages mostly focus on agriculture and trade amongst each other, enjoying a simpler life. Mountains to the north. Forest of Allanar to the east separated by a bay. Ghivanni Delta to the south across the bay and river.
+    notes: Clear night skies, visible constellations.
+
+  - name: Forest of Allanar
+    type: forest
+    map_location: north, northeast
+    bounds: [[1600, 300], [2900, 1500]]
+    desc: In the northeast lies the Forest of Allanar, a 200-mile arboreal forest. Dense, ancient woodland. Mountains to the north. Merchant's Pass to the southwest. Starview Plains to the west separated by a bay (road goes around the bay via Oakwood).
+    notes: The region is known for its Elven population and magical knowledge.
+
+  - name: Merchant's Pass
+    type: valley_pass, desert
+    map_location: center
+    desc: Central desert area, is a trade center with Leskyir as its hub. Empty lands to the east, rocks and desert in the center.
+    notes: Safest road across the mountains, guarded by caravans, desert, trade roads, oasis.
+
+  - name: Iron Ridge Mountains
+    type: mountain_range
+    map_location: south, southwest
+    bounds: [[600, 2600], [1800, 3700]]
+    desc: Massive mountain range on southwest side of the continent. West from The Fading Swamp, south from Merchant's Pass. Made of dense granite and iron ore.
+    notes: Rugged terrain, rich in minerals, home to dwarven clans and mountain tribes. This region is famous for its mines and craftsmanship.
+
+  - name: Ghivanni Delta
+    type: river_delta
+    map_location: west
+    bounds: [[0, 1300], [1000, 2300]]
+    desc: Western delta known for its trade and port activities, the region is home to various races, particularly Gnomes.
+    notes: Main trade hub for food and fish, prone to flooding.
+
+  - name: The Fading Swamp
+    type: swamp
+    map_location: southeast
+    bounds: [[2000, 2700], [2800, 3700]]
+    desc: Vast marshland in the southeast, full of fog and decay. Dangerous swamp area inhabited mostly by Lightfoot Halflings and some Elves. Empty lands to the south. Iron Ridge Mountains to the west, Merchant's Pass to the northwest.
+    notes: Dangerous terrain, home to unique flora and fauna, rumored to have ancient ruins.
+
+big_cities:
+  - name: Leskyir
+    type: big city
+    region: Merchant's Pass
+    coords: [1600, 1800]
+    desc: Central trade hub at the heart of Merchant's Pass.
+    small_settlements:
+      - Oasis of Serenity (small city): 90° (E), 2.5 days [reverse: 270° (W)]
+      - Village of Dust (village): 100° (E), 5.5 days [reverse: 280° (W)]
+      - Ironwood (small city): 230° (SW), 2.5 days [reverse: 50° (NE)]
+
+  - name: Æressari
+    type: big city
+    region: Forest of Allanar
+    coords: [2100, 900]
+    desc: Fortress city in the Forest of Allanar. Mountains to the north.
+    small_settlements:
+      - Stormwood (small city): 100° (E), 5.5 days [reverse: 280° (W)]
+      - Eslym (small city): 110° (ESE), 6.5 days [reverse: 290° (W)]
+      - Andizure (small city): 40° (NE), 4.5 days [reverse: 220° (SSW)]
+      - Cerallya (village): 320° (WNW), 2.5 days [reverse: 140° (SE)]
+      - Teafield (small city): 240° (SW), 2 days [reverse: 60° (ENE)]
+      - Oakwood (small city): 230° (SW), 4.5 days [reverse: 50° (NE)]
+      - Strauvani (small city): 170° (SSE), 5.5 days [reverse: 350° (NW)]
+
+  - name: Velahdur
+    type: big city
+    region: Iron Ridge Mountains
+    coords: [1400, 2700]
+    desc: Stronghold in the Iron Ridge Mountains, guarding the southern passes.
+    small_settlements:
+      - Ironhaven (small city): 110° (ESE), 5.5 days [reverse: 290° (W)]
+      - Gondoba (small port city): 150° (SE), 4 days [reverse: 330° (NW)]
+      - Therum (small port city): 200° (S), 9.5 days [reverse: 20° (NNE)]
+      - Stonehaven (small port city): 220° (SSW), 8.5 days [reverse: 40° (NE)]
+      - Dhuran (village): 230° (SW), 6 days [reverse: 50° (NE)]
+      - Venragh (small city): 230° (SW), 3.5 days [reverse: 50° (NE)]
+      - Giggeview (small city): 270° (WSW), 2.5 days [reverse: 90° (E)]
+      - Hillsburrow (small city): 0° (N), 2.5 days [reverse: 180° (S)]
+
+  - name: Emberden
+    type: big port city
+    region: Ghivanni Delta
+    coords: [400, 2100]
+    desc: Major harbor city in the western delta, trading hub with the seas.
+    small_settlements:
+      - Emberridge (small city): 320° (WNW), 1 days [reverse: 140° (SE)]
+      - Esabury (small port city): 330° (NW), 3 days [reverse: 150° (SE)]
+      - Pyre Port (small port city): 350° (NW), 5.5 days [reverse: 170° (SSE)]
+      - Mirevon (small city): 50° (NE), 2.5 days [reverse: 230° (SW)]
+      - Glorre (village): 80° (E), 3.5 days [reverse: 260° (WSW)]
+      - Vlinas (small city): 30° (NE), 4 days [reverse: 210° (SSW)]
+      - Silvagh (small port city): 120° (ESE), 2 days [reverse: 300° (W)]
+      - Swampwood (port village): 140° (SE), 3.5 days [reverse: 320° (WNW)]
+      - Kharn (village): 110° (ESE), 4.5 days [reverse: 290° (W)]
+
+  - name: Varapor
+    type: big city
+    region: The Fading Swamp
+    coords: [2400, 3400]
+    desc: Major city in the Fading Swamp, known for its unique culture and swamp traditions.
+    small_settlements:
+      - Istegan (small city): 340° (NW), 3 days [reverse: 160° (SSE)]
+
+  - name: Starview
+    type: city
+    region: Starview Plains
+    coords: [800, 950]
+    desc: Agricultural hub of the Starview Plains, known for its clear night skies and peaceful farming communities.
+
+routes:
+  - from: Leskyir
+    to: Æressari
+    distance: 9.5 days
+    direction: 30° (NE)
+    reverse_direction: 210° (SSW)
+    via: [Leskyir, Oakwood, Æressari]
+
+  - from: Leskyir
+    to: Velahdur
+    distance: 12 days
+    direction: 190° (S)
+    reverse_direction: 10° (NNE)
+    via: [Leskyir, Ironwood, Giggeview, Velahdur]
+
+  - from: Leskyir
+    to: Emberden
+    distance: 11.5 days
+    direction: 260° (WSW)
+    reverse_direction: 80° (E)
+    via: [Leskyir, Mirevon, Emberden]
+
+  - from: Leskyir
+    to: Varapor
+    distance: 16 days
+    direction: 150° (SE)
+    reverse_direction: 330° (NW)
+    via: [Leskyir, Ironhaven, Istegan, Varapor]
+
+  - from: Leskyir
+    to: Starview
+    distance: 13.5 days
+    direction: 320° (WNW)
+    reverse_direction: 140° (SE)
+    via: [Leskyir, Oakwood, Starview]
+
+  - from: Æressari
+    to: Velahdur
+    distance: 21.5 days
+    direction: 200° (S)
+    reverse_direction: 20° (NNE)
+    via: [Æressari, Oakwood, Leskyir, Ironwood, Giggeview, Velahdur]
+
+  - from: Æressari
+    to: Emberden
+    distance: 21 days
+    direction: 230° (SW)
+    reverse_direction: 50° (NE)
+    via: [Æressari, Oakwood, Leskyir, Mirevon, Emberden]
+
+  - from: Æressari
+    to: Varapor
+    distance: 26 days
+    direction: 170° (SSE)
+    reverse_direction: 350° (NW)
+    via: [Æressari, Teafield, Oakwood, Leskyir, Ironhaven, Istegan, Varapor]
+
+  - from: Æressari
+    to: Starview
+    distance: 12.5 days
+    direction: 270° (WSW)
+    reverse_direction: 90° (E)
+    via: [Æressari, Oakwood, Starview]
+
+  - from: Velahdur
+    to: Emberden
+    distance: 23 days
+    direction: 300° (W)
+    reverse_direction: 120° (ESE)
+    via: [Velahdur, Giggeview, Leskyir, Mirevon, Emberden]
+    note: Long route due to large river that must be circumvented
+
+  - from: Velahdur
+    to: Varapor
+    distance: 11.5 days
+    direction: 120° (ESE)
+    reverse_direction: 300° (W)
+    via: [Velahdur, Ironhaven, Istegan, Varapor]
+
+  - from: Velahdur
+    to: Starview
+    distance: 25 days
+    direction: 340° (NW)
+    reverse_direction: 160° (SSE)
+    via: [Velahdur, Giggeview, Leskyir, Oakwood, Starview]
+
+  - from: Emberden
+    to: Varapor
+    distance: 27.5 days
+    direction: 120° (ESE)
+    reverse_direction: 300° (W)
+    via: [Emberden, Mirevon, Leskyir, Ironhaven, Istegan, Varapor]
+
+  - from: Emberden
+    to: Starview
+    distance: 12 days
+    direction: 20° (NNE)
+    reverse_direction: 200° (S)
+    via: [Emberden, Pyre Port, Starview]
+
+  - from: Varapor
+    to: Starview
+    distance: 29.5 days
+    direction: 330° (NW)
+    reverse_direction: 150° (SE)
+    via: [Varapor, Istegan, Ironhaven, Leskyir, Oakwood, Starview]

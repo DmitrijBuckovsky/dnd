@@ -1,0 +1,94 @@
+# AL'MUNDI - COMPACT WORLD DATA
+#
+# CRITICAL TRAVEL RULES FOR SMALL SETTLEMENTS:
+# When routing between small settlements, think about compass directions:
+# - If you're heading SOUTH and your destination is NORTH of a city on that route, you should reach it BEFORE the city, not after.
+# - Going past a city and then backtracking in the opposite direction is always wrong
+# - Character can always choose to go directly and not via a big city or take a route. He can go off-road if needed.
+# - NEVER backtrack if it creates opposite directions (going S then back N means you passed the point)
+# - Small settlements near big cities can be "on the way" even if not listed in route's "via"
+# - Check directions: If traveling Leskyir→Velahdur (S direction via Ironwood,Giggeview) and target 
+#    settlement is N of Velahdur, you likely pass near it BEFORE reaching Velahdur - don't go to Velahdur first!
+# - Example: Leskyir → Hillsburrow: Do not go Leskyir → Velahdur → Hillsburrow (S then N), instead go directly
+# - For settlements under same parent: direct travel (sum their distances from parent)
+# - Always consider geography and directions to avoid nonsensical backtracking
+
+description: The continent of Al'mundi is a typical D&D style fantasy world. Al'mundi is a vast landmass surrounded by water, home to various races such as Dwarves, Elves, Halflings, Humans, Dragonborn, Gnomes, Half-elves, Half-orcs, and Tieflings. The continent is divided into several regions, each with unique characteristics and settlements.
+
+map:
+  size: 3000x4000 px
+  coordinate_system: "[0,0] = top-left, x grows right, y grows down"
+  scale: 114.4 px/day
+  azimuths: "rounded to 10°"
+  distances: "rounded to 0.5 days"
+
+regions:
+  - Starview Plains (NW): Small to medium-sized villages inhabited by Humans, Gnomes, Halflings, Tieflings, Half-Elves, and Half-Orcs. These villages mostly focus on agriculture and trade amongst each other, enjoying a simpler life. Mountains to the north. Forest of Allanar to the east separated by a bay. Ghivanni Delta to the south across the bay and river. Clear night skies, visible constellations.
+  
+  - Forest of Allanar (NE): In the northeast lies the Forest of Allanar, a 200-mile arboreal forest. Dense, ancient woodland. Mountains to the north. Merchant's Pass to the southwest. Starview Plains to the west separated by a bay (road goes around the bay via Oakwood). The region is known for its Elven population and magical knowledge.
+  
+  - Merchant's Pass (center): Central desert area, is a trade center with Leskyir as its hub. Empty lands to the east, rocks and desert in the center. Safest road across the mountains, guarded by caravans, desert, trade roads, oasis.
+  
+  - Iron Ridge Mountains (S/SW): Massive mountain range on southwest side of the continent. West from The Fading Swamp, south from Merchant's Pass. Made of dense granite and iron ore. Rugged terrain, rich in minerals, home to dwarven clans and mountain tribes. This region is famous for its mines and craftsmanship.
+  
+  - Ghivanni Delta (W): Western delta known for its trade and port activities, the region is home to various races, particularly Gnomes. Main trade hub for food and fish, prone to flooding.
+  
+  - The Fading Swamp (SE): Vast marshland in the southeast, full of fog and decay. Dangerous swamp area inhabited mostly by Lightfoot Halflings and some Elves. Empty lands to the south. Iron Ridge Mountains to the west, Merchant's Pass to the northwest. Dangerous terrain, home to unique flora and fauna, rumored to have ancient ruins.
+
+cities:
+  Leskyir [1600,1800]: Central trade hub at the heart of Merchant's Pass.
+    - Oasis of Serenity: E 2.5d
+    - Village of Dust: E 5.5d
+    - Ironwood: SW 2.5d
+
+  Æressari [2100,900]: Fortress city in the Forest of Allanar. Mountains to the north.
+    - Stormwood: E 5.5d
+    - Eslym: ESE 6.5d
+    - Andizure: NE 4.5d
+    - Cerallya: WNW 2.5d
+    - Teafield: SW 2d
+    - Oakwood: SW 4.5d
+    - Strauvani: SSE 5.5d
+
+  Velahdur [1400,2700]: Stronghold in the Iron Ridge Mountains, guarding the southern passes.
+    - Ironhaven: ESE 5.5d
+    - Gondoba: SE 4d
+    - Therum: S 9.5d
+    - Stonehaven: SSW 8.5d
+    - Dhuran: SW 6d
+    - Venragh: SW 3.5d
+    - Giggeview: WSW 2.5d
+    - Hillsburrow: N 2.5d
+
+  Emberden [400,2100]: Major harbor city in the western delta, trading hub with the seas.
+    - Emberridge: WNW 1d
+    - Esabury: NW 3d
+    - Pyre Port: NW 5.5d
+    - Mirevon: NE 2.5d
+    - Glorre: E 3.5d
+    - Vlinas: NE 4d
+    - Silvagh: ESE 2d (island)
+    - Swampwood: SE 3.5d (island)
+    - Kharn: ESE 4.5d (river)
+
+  Varapor [2400,3400]: Major city in the Fading Swamp, known for its unique culture and swamp traditions.
+    - Istegan: NW 3d
+
+  Starview [800,950]: Agricultural hub of the Starview Plains, known for its clear night skies and peaceful farming communities.
+
+routes:
+  Leskyir-Æressari: 9.5d NE via Oakwood
+  Leskyir-Velahdur: 12d S via Ironwood,Giggeview
+  Leskyir-Emberden: 11.5d WSW via Mirevon
+  Leskyir-Varapor: 16d SE via Ironhaven,Istegan
+  Leskyir-Starview: 13.5d WNW via Oakwood
+  Æressari-Velahdur: 21.5d S via Oakwood,Leskyir,Ironwood,Giggeview
+  Æressari-Emberden: 21d SW via Oakwood,Leskyir,Mirevon
+  Æressari-Varapor: 26d SSE via Teafield,Oakwood,Leskyir,Ironhaven,Istegan
+  Æressari-Starview: 12.5d WSW via Oakwood
+  Velahdur-Emberden: 23d W via Giggeview,Leskyir,Mirevon (river detour)
+  Velahdur-Varapor: 11.5d ESE via Ironhaven,Istegan
+  Velahdur-Starview: 25d NW via Giggeview,Leskyir,Oakwood
+  Emberden-Varapor: 27.5d ESE via Mirevon,Leskyir,Ironhaven,Istegan
+  Emberden-Starview: 12d NNE via Pyre Port
+  Varapor-Starview: 29.5d NW via Istegan,Ironhaven,Leskyir,Oakwood

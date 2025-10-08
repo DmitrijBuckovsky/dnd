@@ -1,0 +1,91 @@
+============
+=== DIMA ===
+============
+Name: Dima
+Race: Human
+Class: Rogue (Thief)
+Level: 5 (8225/14000 XP)
+Gender: Male
+Alignment: Neutral Good
+Background: 
+
+Rations: 6.66 d
+Water: 2/4 d
+Coins: 96 gp, 27 sp, 0 cp
+
+Hit Points: 40/40 (HD: 5/5d8 + CON)
+
+=== ABILITIES ===
+Strength: 11 (+0)
+Dexterity: 18 (+4)
+Constitution: 15 (+2)
+Intelligence: 9(-1)
+Wisdom: 13 (+1)
+Charisma: 14 (+2)
+Proficiency Bonus: +3
+AC: 15
+
+=== SAVING THROWS ===
+STR +0, (P)DEX +7, CON +2, INT -1, WIS +1, (P)CHA +5
+
+=== SKILLS (Proficiencies & Expertise) ===
+Expertise: Stealth, Persuasion
+Perception (Wis): +4
+Acrobatics (Dex): +7
+Persuasion (Cha): +8
+Stealth (Dex): +10
+Thieves’ Tools: +7
+Sleight of Hand (Dex): +7
+Passive Perception: 14
+Passive Investigation: 11
+Passive Insight: 13
+
+=== TRAITS & CLASS FEATURES ===
+Sneak Attack (3d6) — jednou za kolo, pokud máš výhodu na útok nebo spojence v 5 ft od cíle
+Cunning Action — bonusová akce: Dash, Disengage, nebo Hide
+Thieves’ Cant — tajný jazyk zlodějů
+Fast Hands (Thief) — bonusová akce může použít předmět nebo nástroje
+Second-Story Work (Thief) — lezeš rychleji, ignoruješ obtížný terén při lezení
+Uncanny Dodge — reakce: snížíš poškození z jednoho útoku na polovinu
+
+=== ATTACKS ===
+Rapier (finesse)
+ Attack: +7 (1d20 + DEX + PB)
+ Damage: 1d8 + 4 piercing (+3d6 Sneak Attack)
+
+Dagger (finesse, thrown 20/60)
+ Attack: +7
+ Damage: 1d4 + 4 piercing (+3d6 Sneak Attack)
+
+Shortbow (range 80/320, 20 arrows)
+ Attack: +7
+ Damage: 1d6 + 4 piercing (+3d6 Sneak Attack)
+
+=== EQUIPMENT ===
+Rapier
+- Dagger
+- Shortbow (20 arrows)
+- Leather Armor
+- Thieves’ Tools
+- Dungeoneer’s Pack
+
+=== Inventory ===
+- páčidlo
+- kladivo
+- 10 hrebu do skaly
+- 10 sáhů lana
+- lucernu
+- 2 lahve oleje
+- křesadlo
+- kompas
+- mapa
+- vlnena deka
+- 50 stop konopného provazu
+- vak na vodu
+- vetsi kozeny vak
+- cutora
+- zasoby jidla
+- sada na údržbu zbraní (jemný kovářský olej, jemný brusný kámen, Smolku na tětivu a ochranný vosk)
+- sada na údržbu kožené zbroje (kondicionér na kůži a ochranný vosk)
+- Mapa do stare štoly
+- maly modry vzacny brouseny kamen

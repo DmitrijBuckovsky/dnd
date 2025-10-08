@@ -1,0 +1,128 @@
+# === CALCULATED DISTANCES AND AZIMUTHS ===
+# Scale: 114.4 px/day
+# Map size: 3000 × 4000 px
+# Coordinate system: [0,0] = top-left, x grows right, y grows down
+# Azimuths rounded to 10°, distances to 0.5 days
+
+# === BIG CITIES ===
+Leskyir [1600,1800] ↔ Æressari [2100,900]:
+  distance: 9 days
+  Leskyir → Æressari: 30° (NE)
+  Æressari → Leskyir: 210° (SSW)
+
+Leskyir [1600,1800] ↔ Velahdur [1400,2700]:
+  distance: 8 days
+  Leskyir → Velahdur: 190° (S)
+  Velahdur → Leskyir: 10° (NNE)
+
+Leskyir [1600,1800] ↔ Emberden [400,2100]:
+  distance: 11 days
+  Leskyir → Emberden: 260° (WSW)
+  Emberden → Leskyir: 80° (E)
+
+Leskyir [1600,1800] ↔ Varapor [2400,3400]:
+  distance: 15.5 days
+  Leskyir → Varapor: 150° (SE)
+  Varapor → Leskyir: 330° (NW)
+
+Leskyir [1600,1800] ↔ Starview Plains [800,950]:
+  distance: 10 days
+  Leskyir → Starview Plains: 320° (WNW)
+  Starview Plains → Leskyir: 140° (SE)
+
+Æressari [2100,900] ↔ Velahdur [1400,2700]:
+  distance: 17 days
+  Æressari → Velahdur: 200° (S)
+  Velahdur → Æressari: 20° (NNE)
+
+Æressari [2100,900] ↔ Emberden [400,2100]:
+  distance: 18 days
+  Æressari → Emberden: 230° (SW)
+  Emberden → Æressari: 50° (NE)
+
+Æressari [2100,900] ↔ Varapor [2400,3400]:
+  distance: 22 days
+  Æressari → Varapor: 170° (SSE)
+  Varapor → Æressari: 350° (NW)
+
+Æressari [2100,900] ↔ Starview Plains [800,950]:
+  distance: 11.5 days
+  Æressari → Starview Plains: 270° (WSW)
+  Starview Plains → Æressari: 90° (E)
+
+Velahdur [1400,2700] ↔ Emberden [400,2100]:
+  distance: 10 days
+  Velahdur → Emberden: 300° (W)
+  Emberden → Velahdur: 120° (ESE)
+
+Velahdur [1400,2700] ↔ Varapor [2400,3400]:
+  distance: 10.5 days
+  Velahdur → Varapor: 120° (ESE)
+  Varapor → Velahdur: 300° (W)
+
+Velahdur [1400,2700] ↔ Starview Plains [800,950]:
+  distance: 16 days
+  Velahdur → Starview Plains: 340° (NW)
+  Starview Plains → Velahdur: 160° (SSE)
+
+Emberden [400,2100] ↔ Varapor [2400,3400]:
+  distance: 21 days
+  Emberden → Varapor: 120° (ESE)
+  Varapor → Emberden: 300° (W)
+
+Emberden [400,2100] ↔ Starview Plains [800,950]:
+  distance: 10.5 days
+  Emberden → Starview Plains: 20° (NNE)
+  Starview Plains → Emberden: 200° (S)
+
+Varapor [2400,3400] ↔ Starview Plains [800,950]:
+  distance: 25.5 days
+  Varapor → Starview Plains: 330° (NW)
+  Starview Plains → Varapor: 150° (SE)
+
+# ========================================
+# === SMALL CITIES AND VILLAGES ===
+# ========================================
+
+# === LESKYIR [1600,1800] ===
+Small cities:
+  - Oasis of Serenity [1900,1800] (small city): 90° (E), 2.5 days
+  - Village of Dust [2200,1900] (village): 100° (E), 5.5 days
+  - Ironwood [1400,2000] (small city): 230° (SW), 2.5 days
+
+# === ÆRESSARI [2100,900] ===
+Small cities:
+  - Stormwood [2700,1000] (small city): 100° (E), 5.5 days
+  - Eslym [2800,1200] (small city): 110° (ESE), 6.5 days
+  - Andizure [2400,500] (small city): 40° (NE), 4.5 days
+  - Cerallya [1900,700] (village): 320° (WNW), 2.5 days
+  - Teafield [1900,1000] (small city): 240° (SW), 2 days
+  - Oakwood [1700,1200] (small city): 230° (SW), 4.5 days
+  - Strauvani [2200,1500] (small city): 170° (SSE), 5.5 days
+
+# === VELAHDUR [1400,2700] ===
+Small cities:
+  - Ironhaven [2000,2900] (small city): 110° (ESE), 5.5 days
+  - Gondoba [1600,3100] (small port city): 150° (SE), 4 days
+  - Therum [1000,3700] (small port city): 200° (S), 9.5 days
+  - Stonehaven [800,3500] (small port city): 220° (SSW), 8.5 days
+  - Dhuran [900,3200] (village): 230° (SW), 6 days
+  - Venragh [1100,3000] (small city): 230° (SW), 3.5 days
+  - Giggeview [1100,2700] (small city): 270° (WSW), 2.5 days
+  - Hillsburrow [1400,2400] (small city): 0° (N), 2.5 days
+
+# === EMBERDEN [400,2100] ===
+Small cities:
+  - Emberridge [300,2000] (small city): 320° (WNW), 1 days
+  - Esabury [200,1800] (small port city): 330° (NW), 3 days
+  - Pyre Port [300,1500] (small port city): 350° (NW), 5.5 days
+  - Mirevon [600,1900] (small city): 50° (NE), 2.5 days
+  - Glorre [800,2000] (village): 80° (E), 3.5 days
+  - Vlinas [600,1700] (small city): 30° (NE), 4 days
+  - Silvagh [600,2200] (small port city): 120° (ESE), 2 days
+  - Swampwood [700,2400] (port village): 140° (SE), 3.5 days
+  - Kharn [900,2300] (village): 110° (ESE), 4.5 days
+
+# === VARAPOR [2400,3400] ===
+Small cities:
+  - Istegan [2300,3100] (small city): 340° (NW), 3 days
